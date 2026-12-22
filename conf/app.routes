@@ -1,5 +1,54 @@
 # microservice specific routes
 
-->         /hmrc-frontend           hmrcfrontend.Routes
-GET        /                        uk.gov.hmrc.digitalengagementplatformccasfrontend.controllers.HelloWorldController.helloWorld
-GET        /assets/*file            controllers.Assets.versioned(path = "/public", file: Asset)
+->          /hmrc-frontend          hmrcfrontend.Routes
+
+GET         /assets/*file                                                   controllers.Assets.versioned(path="/public", file: Asset)
+
+GET         /webchat/service-unavailable                                    controllers.WebchatController.serviceUnavailable
+
+GET         /webchat/national-clearance-hub                                 controllers.WebchatController.nationalClearanceHub
+GET         /webchat/wmr-ni-abroad-eu                                       controllers.WebchatController.wmrNiAbroadEu
+GET         /webchat/wmr-ni-abroad-non-eu                                   controllers.WebchatController.wmrNiAbroadNonEu
+GET         /webchat/help-for-users-with-additional-needs                   controllers.WebchatController.additionalNeedsHelp
+GET         /webchat/paye-and-self-assessment-resolutions                   controllers.WebchatController.payeandSelfAssessmentResolutions
+GET         /webchat/paye-and-self-assessment-bereavement                   controllers.WebchatController.bereavement
+GET         /webchat/wmr-ni-repayment                                       controllers.WebchatController.wmrNiRepayment
+GET         /webchat/wmr-ni-credits                                         controllers.WebchatController.wmrNiCredit
+GET         /webchat/wmr-adl-sa-repayment                                   controllers.WebchatController.wmrAdlSaRepayment
+GET         /webchat/wmr-ni-a1cert                                          controllers.WebchatController.wmrNiA1Cert
+
+GET         /accessibility-statement                                        controllers.AccessibilityStatementController.accessibility(userAction: Option[String])
+
+GET         /chat/customs-and-international-trade                           controllers.CiapiController.CiapiController.customsInternationalTrade
+GET			/chat/vat-online									            controllers.CiapiController.CiapiController.vatOnline
+GET         /chat/corporation-tax                                           controllers.CiapiController.CiapiController.corporationTax
+GET         /chat/child-benefit                                             controllers.CiapiController.CiapiController.childBenefit
+GET         /chat/construction-industry-scheme                              controllers.CiapiController.CiapiController.constructionIndustryScheme
+GET         /chat/self-assessment                                           controllers.CiapiController.CiapiController.selfAssessment
+GET         /chat/online-services-helpdesk                                  controllers.CiapiController.CiapiController.onlineServicesHelpdesk
+GET         /chat/employer-enquiries                                        controllers.CiapiController.CiapiController.employerEnquiries
+GET         /chat/trade-tariff                                              controllers.CiapiController.CiapiController.tradeTariff
+GET         /chat/payment-problems                                          controllers.CiapiController.CiapiController.debtManagement
+GET         /chat/national-insurance                                        controllers.CiapiController.CiapiController.nationalInsurance
+GET         /chat/national-minimum-wage                                     controllers.CiapiController.CiapiController.nationalMinimumWage
+GET         /chat/paye                                                      controllers.CiapiController.CiapiController.paye
+GET         /chat/inheritance-tax                                           controllers.CiapiController.CiapiController.inheritanceTax
+GET         /chat/anti-money-laundering                                     controllers.CiapiController.CiapiController.antiMoneyLaunderingServices
+GET         /chat/self-assessment-filing                                    controllers.CiapiController.CiapiController.selfAssessment
+GET         /chat/self-assessment-cessation                                 controllers.CiapiController.CiapiController.selfAssessment
+GET         /chat/help-to-save                                              controllers.CiapiController.CiapiController.helpToSave
+GET         /chat/agent-dedicated-line-ind                                  controllers.CiapiController.CiapiController.agentDedicatedLine
+GET         /chat/trusts                                                    controllers.CiapiController.CiapiController.trusts
+GET         /chat/childcare-service                                         controllers.CiapiController.CiapiController.childcareService
+GET         /chat/additional-income                                         controllers.CiapiController.CiapiController.additionalIncome
+GET         /chat/mtd-income-tax                                            controllers.CiapiController.CiapiController.makingTaxDigital
+GET         /chat/hmrc-app                                                  controllers.CiapiController.CiapiController.getHelpFromHmrcDa
+
+
+GET         /feature-switches/:switchName                                   controllers.FeatureSwitchController.getFeatureSwitch(switchName: String)
+
+GET         /hmrc-digital-assistant                                         controllers.DigitalAssistantListController.digitalAssistantList
+
++nocsrf
+POST        /monitoring/nuance-status                                       controllers.monitoring.MonitoringController.monitorNuanceStatus
+

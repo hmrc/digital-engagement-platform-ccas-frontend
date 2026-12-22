@@ -1,0 +1,12 @@
+// Copied and cut down from node_modules/govuk-frontend/govuk/core/_typography
+@import "lib/govuk-frontend/dist/govuk/settings/index";
+@import "lib/govuk-frontend/dist/govuk/helpers/index";
+@import "lib/govuk-frontend/dist/govuk/tools/index";
+
+#cui-messaging-container {
+  @extend .govuk-body !optional;
+}
+.ciapiSkinChatTranscript a {
+  @include govuk-link-common;
+  @include govuk-link-style-default;
+}

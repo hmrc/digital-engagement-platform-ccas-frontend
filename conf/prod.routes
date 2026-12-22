@@ -1,3 +1,4 @@
 # Add all the application routes to the app.routes file
-->         /digital-engagement-platform-ccas-frontend              app.Routes
-->         /                          health.Routes
+->          /ask-hmrc                   app.Routes
+->          /chat                       ivr.Routes
+->          /                           health.Routes

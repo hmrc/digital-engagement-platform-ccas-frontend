@@ -1,0 +1,67 @@
+@*
+ * Copyright 2023 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@import config.AppConfig
+@import uk.gov.hmrc.webchat.client.WebChatClient
+@import views.html.helper.CSPNonce
+
+@this(
+    govuk_wrapper: GovukWrapperCUI,
+    appConfig: AppConfig,
+    webChatClient: WebChatClient
+)
+
+@(title: String, sidebar: Option[Html] = None, displayBannerTC: Boolean = false, displayBannerOSH: Boolean = false, displayBannerADL: Boolean = false, displayBannerPAYE: Boolean = false, displayBannerSA: Boolean = false)(mainContent: Html)(implicit request : Request[_], messages: Messages)
+
+@sidebarContent = {
+    @if(sidebar.isDefined) {
+        @sidebar.get
+    }
+}
+
+@scriptElem = {
+
+<script @{CSPNonce.attr}>
+    window.isCUI = true;
+    window.featureSwitchUrl = "@{appConfig.featureSwitchUrl}"
+</script>
+<!--This is only used for fading elements.-->
+
+
+
+
+@if(!appConfig.performanceTest){
+      @{webChatClient.loadCXoneRequiredElements("embeddedDA")}
+}
+
+
+
+
+
+
+
+}
+
+@govuk_wrapper(title = title,
+               sidebar = sidebarContent,
+               mainContent = mainContent,
+               scriptElem = Some(scriptElem),
+               displayBannerTC = displayBannerTC,
+               displayBannerOSH = displayBannerOSH,
+               displayBannerADL = displayBannerADL,
+               displayBannerPAYE = displayBannerPAYE,
+               displayBannerSA = displayBannerSA
+)

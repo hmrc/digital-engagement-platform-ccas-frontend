@@ -1,2 +1,259 @@
-service.name = digital-engagement-platform-ccas-frontend
-service.text = This is your new service
+#global values
+global.title.suffix=- GOV.UK
+global.nav.title=Ask HMRC
+global.nav.va.title=Ask HMRC
+global.text.link.back.to.govuk.p1=Return to Contact HMRC
+global.text.link.contact.p1=For other ways to get in touch, you can
+global.text.link.contact.hmrc.anchor=contact HMRC.
+global.text.link.complain.p1=Find another way to
+global.text.link.complain.hmrc.anchor=complain about HMRC.
+global.back = Back
+global.nuance.div.loading.text=Checking adviser availability.
+global.webchat.title.h2=Webchat
+global.opening.times.title=Opening times:
+global.opening.times.8to4=Monday to Friday, 8am to 4pm
+global.opening.times.8_30to4_30=Monday to Friday, 8:30am to 4:30pm
+global.opening.times.8_30to5=Monday to Friday, 8:30am to 5pm
+global.opening.times.8to7_30=Monday to Friday, 8am to 7:30pm
+global.opening.times.8to6=Monday to Friday, 8am to 6pm
+global.opening.times.9to4=Monday to Friday, 9am to 4pm
+global.opening.times.saturday.8to4=Saturday, 8am to 4pm
+global.opening.times.weekend.p=Closed weekends and bank holidays.
+global.opening.times.24_7=24 hours a day, 7 days a week
+global.closed.time.sun.bankholidays=Closed Sundays and bank holidays.
+global.closed.time.sun=Closed Sundays.
+global.ivr.info=The chat will pop up when advisers are available. You might join a queue before you’re connected.
+
+#Global Notification Banner
+globalNotification.banner.title = Important
+globalNotification.banner.p = <p id= "globalBanner" class="govuk-notification-banner__heading">Phone lines are unavailable due to a technical issue we’re working to resolve. You can still use the online services as normal.</p>
+
+#TC Notification Banner
+tcNotification.banner.title = Important
+tcNotification.banner.p = <p id= "tcBanner" class="govuk-notification-banner__heading">Tax Credits are ending on 5 April 2025. <a href="https://www.tax.service.gov.uk/personal-account/tax-credits-are-ending" target="_blank">Find more information from your Personal Tax Account.</a></p>
+
+#OSH Notification Banner
+oshNotification.banner.title = Important
+oshNotification.banner.p = <p id= "oshBanner" class="govuk-notification-banner__heading">This service is for technical queries with your online account. If your question is about completing Self Assessment, call 0300 200 3310.</p>
+
+#ADL Notification Banner
+adlNotification.banner.title = Important
+adlNotification.banner.p = <p id= "adlBanner" class="govuk-notification-banner__heading">If you’re an agent, find out  <a href="https://www.gov.uk/government/collections/making-tax-digital-for-income-tax-as-an-agent-step-by-step" target="_blank">how to use Making Tax Digital for Income Tax for clients (opens in a new tab)</a>.</p>
+
+#PAYE Notification Banner
+payeNotification.banner.title = Important
+payeNotification.banner.p = <p id= "payeBanner" class="govuk-notification-banner__heading">We cannot help with 2024 to 2025 tax refund queries until you’ve received a P800 (tax calculation letter). We’re sending these out by 31 May.</p>
+
+#SA Notification Banner
+saNotification.banner.title = Important
+saNotification.banner.p = <p id= "saBanner" class="govuk-notification-banner__heading">We cannot process Self Assessment refunds by webchat or phone. You must  <a href="https://www.tax.service.gov.uk/account" target="_blank">sign in to HMRC online services to claim</a>.</p>
+
+#Service Unavailable Page
+service.unavailable.title = Sorry, this webchat is unavailable
+service.unavailable.p1 = We are hoping to provide this webchat from October 2022.
+service.unavailable.p2-1 = You can
+service.unavailable.p2-2 = find other contact details for your query
+
+#National Clearance Hub
+national.clearance.hub.title=National Clearance Hub webchat
+
+#WMR NI Abroad EU
+wmr.ni.abroad.eu.title=EU application to pay National Insurance whilst abroad webchat
+
+#WMR NI Abroad Non EU
+wmr.ni.abroad.non.eu.title=Non-EU application to pay National Insurance whilst abroad webchat
+
+#Debt Management C2C DAv4
+debt.management.title=Payment Plan webchat
+
+#Bereavement
+bereavement.title=Bereavement and deceased estate live chat
+
+#WMRNIRepayment
+wmr.ni.repayment.title=National Insurance repayment webchat
+
+#WMRNICredit
+wmr.ni.credit.title=National Insurance credit application webchat
+
+#WMRNIA1Cert
+wmr.ni.a1cert.title=National Insurance A1/S1 certificate webchat
+
+#WMRADLSARepayment
+wmr.adl.sa.repayment.title=Agent Dedicated Line Self Assessment repayment webchat
+
+#Additional Needs View
+additional.needs.title=HMRC’s Extra Support team webchat
+
+#PAYE / SA Tier 1 resolutions
+paye.sa.resolutions.title=PAYE and Self Assessment resolutions webchat
+paye.sa.resolutions.back.to.complaints=Return to Complain about HMRC
+
+#Payment Problems
+payment.problems.title=Coronavirus (COVID-19): tax support for businesses and self-employed
+payment.problems.p1=If you run a business or are self-employed, you might be eligible for support through our Time To Pay service. This can help you if you are facing financial difficulties and have outstanding tax liabilities.
+payment.problems.p2=Contact us through webchat if you have missed a tax payment or you might miss your next payment due to coronavirus (COVID-19).
+payment.problems.h2.1=Webchat
+payment.problems.h3.1=Self Assessment
+payment.problems.h3.2=VAT
+payment.problems.h3.3=Employers PAYE
+payment.problems.h3.4=Corporation tax
+payment.problems.h2.2=Phone
+payment.problems.p3=Coronavirus (COVID-19) helpline
+payment.problems.p4=We have fewer advisers available to answer your calls due to coronavirus (COVID-19).
+payment.problems.p5=Payment Support Service (PSS) helpline
+payment.problems.p6=If you cannot pay in full before your payment deadline call the PSS helpline. Anyone can use this service, not just businesses.
+payment.problems.p7=When an adviser is available, select the ‘speak to an adviser’ link to open the chat.
+payment.problems.p8=If you do not select the link to open the chat, you will have to wait for the next available adviser.
+
+#General
+va.global.h1.title=Use HMRC’s digital assistant
+va.global.h1.bullet.title=You can also:
+
+#Mix Test Page
+test.mix.ciapi.page.title=Mix Test Page
+
+#Trade Tariffs
+cui.trade.tariffs.enquiries.sidebar.header=Webchat opening hours
+cui.trade.tariffs.enquiries.sidebar.p1=Monday to Friday, 9am to 4:30pm
+cui.trade.tariffs.enquiries.sidebar.p2=Closed bank holidays.
+
+#Test sidebar
+test.sidebar.h2.header=Help for businesses and employers
+test.sidebar.p1=The HMRC chatbot is available at any time to answer your questions about the Coronavirus Job Retention Scheme.
+test.sidebar.p2=If it cannot help you, you can ask to transfer to an HMRC adviser by typing ‘adviser’. Advisers work 8am to 7:30pm, Monday to Friday and do not work bank holidays.
+
+#CUI pages
+cui.page.title=Ask HMRC
+cui.page.title.gov=Chat with HMRC’s digital assistant about tax - GOV.UK
+
+#CIAPI
+
+ciapi.page.title=Ask HMRC online
+
+#National Minimum Wage Enquiries
+
+cui.national.minimum.wage.enquiries.sidebar.p1=Gangmasters & Labour Abuse Authority
+cui.national.minimum.wage.enquiries.sidebar.p2=Employment Agency Standards
+cui.national.minimum.wage.enquiries.sidebar.p3=Health & Safety Executive
+
+#IVR SA
+ivr.self.assessment.title=Self Assessment live chat
+ivr.self.assessment.security.p1=HMRC will never send unsolicited text messages containing links to webpages.
+ivr.self.assessment.security.p2=We will only send a link to webchat after you have requested it.
+ivr.self.assessment.security.p3=If you think you have received a suspicious message, you can
+ivr.self.assessment.security.link= report it online (opens in a new tab).
+
+#IVR DEBT MANAGEMENT
+ivr.debt.management.title=Payment Problems live chat
+ivr.debt.management.security.p1=HMRC will never send unsolicited text messages containing links to webpages.
+ivr.debt.management.security.p2=We will only send a link to webchat after you have requested it.
+ivr.debt.management.security.p3=If you think you have received a suspicious message, you can
+ivr.debt.management.security.link= report it online (opens in a new tab).
+
+#IVR NI
+ivr.national.insurance.title=National Insurance live chat
+ivr.national.insurance.security.p1=HMRC will never send unsolicited text messages containing links to webpages.
+ivr.national.insurance.security.p2=We will only send a link to webchat after you have requested it.
+ivr.national.insurance.security.p3=If you think you have received a suspicious message, you can
+ivr.national.insurance.security.link= report it online (opens in a new tab).
+
+#IVR EHL
+ivr.employer.helpline.title=Employer Helpline live chat
+ivr.employer.helpline.security.p1=HMRC will never send unsolicited text messages containing links to webpages.
+ivr.employer.helpline.security.p2=We will only send a link to webchat after you have requested it.
+ivr.employer.helpline.security.p3=If you think you have received a suspicious message, you can
+ivr.employer.helpline.security.link= report it online (opens in a new tab).
+
+#IVR CIS
+ivr.construction.industry.scheme.title=Construction Industry Scheme live chat
+ivr.construction.industry.scheme.security.p1=HMRC will never send unsolicited text messages containing links to webpages.
+ivr.construction.industry.scheme.security.p2=We will only send a link to webchat after you have requested it.
+ivr.construction.industry.scheme.security.p3=If you think you have received a suspicious message, you can
+ivr.construction.industry.scheme.security.link= report it online (opens in a new tab).
+
+#Digital Assistant List Page
+digital.assistant.list.page.title=Ask HMRC Online
+
+digital.assistant.list.showNMWCUI.title = National Minimum Wage
+digital.assistant.list.showNMWCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/national-minimum-wage
+digital.assistant.list.showNMWCUI.description = Chat about entitlement and what you can do if you’re not being paid enough.
+
+digital.assistant.list.showCHBCUI.title = Child Benefit
+digital.assistant.list.showCHBCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/child-benefit
+digital.assistant.list.showCHBCUI.description = Chat about eligibility, claiming or stopping Child Benefit.
+
+digital.assistant.list.showCISCUI.title = Construction Industry Scheme (CIS)
+digital.assistant.list.showCISCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/construction-industry-scheme
+digital.assistant.list.showCISCUI.description = Chat about registering and using CIS.
+
+digital.assistant.list.showCTCUI.title = Corporation Tax
+digital.assistant.list.showCTCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/corporation-tax
+digital.assistant.list.showCTCUI.description = Chat about registering, filing returns and payments.
+
+digital.assistant.list.showCITCUI.title = Import, export and customs
+digital.assistant.list.showCITCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/customs-and-international-trade
+digital.assistant.list.showCITCUI.description = Chat about import and export duty.
+
+digital.assistant.list.showDMCUI.title = Debt Management
+digital.assistant.list.showDMCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/payment-problems
+digital.assistant.list.showDMCUI.description = Chat about payment plans or reallocating payment.
+
+digital.assistant.list.showEHLCUI.title = Tax for employers
+digital.assistant.list.showEHLCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/employer-enquiries
+digital.assistant.list.showEHLCUI.description = Chat about running payroll and employee benefits.
+
+digital.assistant.list.showNICUI.title = National Insurance (NI)
+digital.assistant.list.showNICUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/national-insurance
+digital.assistant.list.showNICUI.description = Chat about your NI record or contributions.
+
+digital.assistant.list.showOSHCUI.title = Online Services
+digital.assistant.list.showOSHCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/online-services-helpdesk
+digital.assistant.list.showOSHCUI.description = Chat about technical issues with HMRC accounts.
+
+digital.assistant.list.showSACUI.title = Self Assessment
+digital.assistant.list.showSACUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/self-assessment
+digital.assistant.list.showSACUI.description = Chat about registering, filing returns and payments.
+
+digital.assistant.list.showH2SCUI.title = Help To Save
+digital.assistant.list.showH2SCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/help-to-save
+digital.assistant.list.showH2SCUI.description = Chat about the eligibility for the scheme, your account or your payments.
+
+digital.assistant.list.showADLCUI.title = Support for Tax Agents
+digital.assistant.list.showADLCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/agent-dedicated-line-ind
+digital.assistant.list.showADLCUI.description = Chat about your clients’ Self Assessment or PAYE needs.
+
+digital.assistant.list.showTTCUI.title = Trade Tariff
+digital.assistant.list.showTTCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/trade-tariff
+digital.assistant.list.showTTCUI.description = Chat about goods you want to import and export.
+
+digital.assistant.list.showPAYECUI.title = Pay As You Earn (PAYE)
+digital.assistant.list.showPAYECUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/paye
+digital.assistant.list.showPAYECUI.description = Chat about tax on your income and tax codes.
+
+digital.assistant.list.showTCCUI.title = Tax credits
+digital.assistant.list.showTCCUI.url =  https://www.tax.service.gov.uk/ask-hmrc/chat/ask-hmrc-online
+digital.assistant.list.showTCCUI.description = Chat about payments, renewals and overpayments.
+
+digital.assistant.list.showVATCUI.title = Value Added Tax (VAT)
+digital.assistant.list.showVATCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/vat-online
+digital.assistant.list.showVATCUI.description = Chat about registering, filing returns and making payments.
+
+digital.assistant.list.showIHTCUI.title = Inheritance Tax and probate
+digital.assistant.list.showIHTCUI.url = http://www.tax.service.gov.uk/ask-hmrc/chat/inheritance-tax
+digital.assistant.list.showIHTCUI.description = Chat about tax affairs when someone dies.
+
+digital.assistant.list.showAMLSCUI.title = Anti-money laundering service
+digital.assistant.list.showAMLSCUI.url = http://www.tax.service.gov.uk/ask-hmrc/chat/anti-money-laundering
+digital.assistant.list.showAMLSCUI.description = Chat about registering for supervision and reporting suspicious activity.
+
+digital.assistant.list.showTrusts.title = Trusts
+digital.assistant.list.showTrusts.url = http://www.tax.service.gov.uk/ask-hmrc/chat/trusts
+digital.assistant.list.showTrusts.description = Chat about registering and managing trusts.
+
+digital.assistant.list.showCSCUI.title = Childcare Service
+digital.assistant.list.showCSCUI.url = http://www.tax.service.gov.uk/ask-hmrc/chat/childcare-service
+digital.assistant.list.showCSCUI.description = Chat about Tax-Free Childcare, free childcare if you’re working and using your online childcare account.
+
+digital.assistant.list.showMTDCUI.title = Making Tax Digital for Income Tax
+digital.assistant.list.showMTDCUI.url = https://www.tax.service.gov.uk/ask-hmrc/chat/mtd-income-tax
+digital.assistant.list.showMTDCUI.description = Chat about signing up, exemption and choosing the right software.

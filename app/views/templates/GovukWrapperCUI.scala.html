@@ -1,0 +1,110 @@
+@*
+ * Copyright 2023 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@import config.AppConfig
+@import play.twirl.api.HtmlFormat
+@import uk.gov.hmrc.hmrcfrontend.views.html.components._
+@import uk.gov.hmrc.hmrcfrontend.views.html.helpers._
+@import uk.gov.hmrc.govukfrontend.views.html.components.GovukBackLink
+@import uk.gov.hmrc.govukfrontend.views.html.components.BackLink
+@import uk.gov.hmrc.govukfrontend.views.html.components.Text
+@import uk.gov.hmrc.govukfrontend.views.html.components.GovukNotificationBanner
+@import uk.gov.hmrc.govukfrontend.views.Aliases.NotificationBanner
+@import uk.gov.hmrc.govukfrontend.views.Aliases.HtmlContent
+
+@import views.html.layouts.OurGovukLayout
+@import views.html.helper.CSPNonce
+
+@this(
+    govukLayout: OurGovukLayout,
+    hmrcHead: HmrcHead,
+    hmrcStandardHeader: HmrcStandardHeader,
+    govukNotificationBanner: GovukNotificationBanner,
+    hmrcReportTechnicalIssueHelper: HmrcReportTechnicalIssueHelper,
+    hmrcStandardFooter: HmrcStandardFooter,
+    hmrcScripts: HmrcScripts,
+    appConfig: AppConfig,
+    govukBackLink : GovukBackLink
+)
+
+@(
+    title: String,
+    sidebar: Html = HtmlFormat.empty,
+    mainContent: Html = HtmlFormat.empty,
+    scriptElem: Option[Html] = None,
+    navTitle: Option[String] = None,
+    displayBannerTC: Boolean = false,
+    displayBannerOSH: Boolean = false,
+    displayBannerADL: Boolean = false,
+    displayBannerPAYE: Boolean = false,
+    displayBannerSA: Boolean = false
+)(implicit request: RequestHeader, messages: play.api.i18n.Messages)
+
+@content = {
+    @mainContent
+    @hmrcReportTechnicalIssueHelper()
+}
+
+@extraHead = {
+    <link @{CSPNonce.attr} href='@routes.Assets.versioned("stylesheets/main.css")' media="screen" rel="stylesheet" type="text/css" />
+}
+
+@headerBlock = {
+    @hmrcStandardHeader(
+        displayHmrcBanner = false
+    )
+}
+
+@beforeContentBlock = {
+    @govukBackLink(BackLink(href="#", content=Text(messages("global.back"))))
+    @govukNotificationBanner(NotificationBanner(titleId = Some("globalBanner"), title = Text(messages("globalNotification.banner.title")), content = HtmlContent(messages("globalNotification.banner.p"))))
+    @if(displayBannerTC) {
+        @govukNotificationBanner(NotificationBanner(titleId = Some("tcBanner"), title = Text(messages("tcNotification.banner.title")), content = HtmlContent(messages("tcNotification.banner.p"))))
+    }
+    @if(displayBannerOSH) {
+        @govukNotificationBanner(NotificationBanner(titleId = Some("oshBanner"), title = Text(messages("oshNotification.banner.title")), content = HtmlContent(messages("oshNotification.banner.p"))))
+    }
+    @if(displayBannerADL) {
+        @govukNotificationBanner(NotificationBanner(titleId = Some("adlBanner"), title = Text(messages("adlNotification.banner.title")), content = HtmlContent(messages("adlNotification.banner.p"))))
+    }
+    @if(displayBannerPAYE) {
+        @govukNotificationBanner(NotificationBanner(titleId = Some("payeBanner"), title = Text(messages("payeNotification.banner.title")), content = HtmlContent(messages("payeNotification.banner.p"))))
+    }
+    @if(displayBannerSA) {
+        @govukNotificationBanner(NotificationBanner(titleId = Some("saBanner"), title = Text(messages("saNotification.banner.title")), content = HtmlContent(messages("saNotification.banner.p"))))
+    }
+}
+
+@wrappedContent = {
+<h1 class="heading-margin-top govuk-heading-xl" id="chat-header">@title</h1>
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+        @content
+    </div>
+    <div class="govuk-grid-column-one-third">
+        @sidebar
+    </div>
+</div>
+}
+
+@govukLayout(
+    pageTitle = Some(messages("cui.page.title.gov")),
+    headBlock = Some(hmrcHead(Some(extraHead))),
+    headerBlock = Some(headerBlock),
+    scriptsBlock = Some(hmrcScripts(scriptElem)),
+    beforeContentBlock = Some(beforeContentBlock),
+    footerBlock = Some(hmrcStandardFooter(accessibilityStatementUrl=Some(appConfig.accessibilityStatementLink(request.uri))))
+)(wrappedContent)

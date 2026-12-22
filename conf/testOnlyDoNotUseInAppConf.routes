@@ -3,11 +3,28 @@
 # !!!WARNING!!! This file MUST NOT be referenced in the "application.conf" file to avoid risk of rolling test routes in the production environment.
 # If you need test routes when running tests in CI make sure that the profile for this micro-service (used by service-manager) defines this router as parameter.
 # To do so add the following line to the micro-service profile: "-Dapplication.router=testOnlyDoNotUseInAppConf.Routes"
-# To start the micro-service locally using the test routes run the following command: "sbt run -Dapplication.router=testOnlyDoNotUseInAppConf.Routes"
+# To start the micro-service locally using the test routes run the following command: "sbt run -Dapplication.router=testOnlyDoNotUseInAppConf.Routes" 
 
 # Any test-only end-point should be defined here.
-# !!!WARNING!!! Every route defined in this file MUST be prefixed with "/test-only/".
+# !!!WARNING!!! Every route defined in this file MUST be prefixed with "/test-only/". This is because NGINX is blocking every uri containing the string "test-only" in production.
 # Failing to follow this rule may result in test routes deployed in production.
 
 # Add all the application routes to the prod.routes file
 ->         /                          prod.Routes
+
++ nocsrf
+GET         /ask-hmrc/test-only/id-test                                         controllers.testOnlyDoNotUseInAppConf.TestController.idTest
+GET         /ask-hmrc/test-only/ci-api/popup                                    controllers.testOnlyDoNotUseInAppConf.TestController.ciApiTestPopup
+GET         /ask-hmrc/test-only/ci-api/proactive                                controllers.testOnlyDoNotUseInAppConf.TestController.ciApiTestProactivePopup
+GET         /ask-hmrc/test-only/ci-api/embedded                                 controllers.testOnlyDoNotUseInAppConf.TestController.ciApiTestEmbedded
+GET         /ask-hmrc/test-only/mix-test-page                                   controllers.testOnlyDoNotUseInAppConf.TestController.mixTest
+GET         /ask-hmrc/test-only/persist-chat-page-one                           controllers.testOnlyDoNotUseInAppConf.TestController.persistChatPageOne
+GET         /ask-hmrc/test-only/persist-chat-page-two                           controllers.testOnlyDoNotUseInAppConf.TestController.persistChatPageTwo
+GET         /ask-hmrc/test-only/c2c-popup-test-page                             controllers.testOnlyDoNotUseInAppConf.TestController.c2cPopup
+GET         /ask-hmrc/test-only/c2c-fixed-popup-test-page                       controllers.testOnlyDoNotUseInAppConf.TestController.c2cFixedPopup
+
+
+# Serve up dummy page that digital-engagement-platform-config would have, to enable chat to work
+# This should only be requested locally.
+GET         /nuance/hmrc-uk-nuance.html                                         controllers.testOnlyDoNotUseInAppConf.TestController.nuanceHtml
+
